@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+
+*.log
+vite-*.err
+vite-*.log
+vite-check.*.log
+
+.DS_Store
+Thumbs.db
